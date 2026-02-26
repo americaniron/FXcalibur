@@ -1,0 +1,110 @@
+FXcalibur Productions offers a wide range of services centered on building cinematic live experiences, which they achieve by fusing Hollywood-grade production with advanced technology and storytelling.1
+
+Their primary service categories and specific offerings include:
+Event Production & Creative Direction: They produce or co-produce events, providing creative direction, event strategy, and venue sourcing with global logistics.1
+Production & Technology: Their capabilities include film-level storytelling, Hollywood-grade production, advanced CGI and animation, and special effects/spectacle design.1
+Content & Sound: They provide high-end video and content creation, sound engineering, and original music production.1
+Talent & Audience Management: This includes talent and celebrity management (for entertainment and speakers), and marketing and audience acquisition.1
+Consulting & Advisory: They offer advisory services and capital/corporate support.1
+VIP & Concierge Services: They provide personal planning and a dedicated concierge for VIP members, celebrities, athletes, and musicians.1
+Sponsorships: They manage sponsorships and partnerships.1
+Their events cater to diverse audiences, including:
+Everyone: Services such as "Bromance" and "Womance" weekends, cottage getaways, bachelor/bachelorette parties, consumer shows, and gala events.1
+Corporate: Planning for corporate events, retreats, new product launches, and team-building activities.1
+Affiliate & Specialized: Charitable event planning, seminars, business networking, and MMA events.1
+What services does FXcalibur Productions offer under the category of 'Production & Technology'?
+Under the category of 'Production & Technology,' FXcalibur Productions offers the following services:
+Film-level storytelling1
+Hollywood-grade production1
+Advanced CGI & animation1
+Special effects & spectacle design2
+Technology, animation, CGI & special FX3
+What types of events does FXcalibur Productions list for 'CORPORATE' clients?
+FXcalibur Productions lists the following types of events for 'CORPORATE' clients:
+Corporate Event Planning1
+Corporate Retreats2
+Film & Music Events3
+New Product Launches4
+Team Building Activities5
+What services does FXcalibur Productions offer under the 'Content & Sound' category, based on the provided document?
+Based on the provided document, FXcalibur Productions offers the following services related to 'Content & Sound':
+High-End Video & Content Creation1
+Sound Engineering & Original Music Production2
+What services does FXcalibur Productions offer under 'Talent & Celebrity Management'?
+FXcalibur Productions offers the following services under the 'Talent & Celebrity Management' category:
+Talent & Celebrity Management1
+Entertainment & Speakers1
+Celebrities2
+Sports Athletes3
+What services are offered under 'Consulting & Advisory' by FXcalibur Productions?
+Based on the document, the services offered under 'Consulting & Advisory' are:
+Capital & Corporate1
+Advisory2
+What types of events does FXcalibur Productions list for the 'FOR EVERYONE' audience?
+FXcalibur Productions lists the following types of events for the 'FOR EVERYONE' audience:
+BROMANCE NIGHTS & WEEKENDS1
+WOMANCE NIGHTS & WEEKENDS2
+COTTAGE GETAWAYS3
+BACHELOR & BACHELORETTE WEEKENDS4
+PRE-EVENTS & AFTER PARTIES5
+CONSUMER SHOWS6
+THEME PARTIES7
+GALA EVENTS8
+ACTIVITY EVENTS9
+What services does FXcalibur Productions offer under the 'Event Production & Creative Direction' category, based on the full list of services?
+Based on the full list of services provided, the services that fall under the 'Event Production & Creative Direction' category are:
+Produce or Co-Produce Event1
+Creative Direction & Event Strategy2
+Venue Sourcing & Global Logistics3
+What services does FXcalibur Productions offer under the 'Sponsorship & Partnerships' category?
+FXcalibur Productions offers 'Sponsorship & Partnerships' as a service category.1
+What is FXcalibur Productions' tagline?
+FXcalibur Productions' tagline is "WE ARE YOUR GLOBAL ORCHESTRATOR".1
+What types of events are listed for 'AFFILIATE BUSINESS PARTNERSHIPS'?
+The types of events listed for 'AFFILIATE BUSINESS PARTNERSHIPS' are:
+CHARITABLE EVENT PLANNING1
+SEMINARS2
+Business Networking3
+MMA EVENTS4
+What services are listed under 'VIP & Concierge Services' for 'FOR CELEBRITIES & VIP'S'?
+The services listed for 'FOR CELEBRITIES & VIP'S' under VIP and Concierge Services are:
+PERSONAL PLANNING1
+CONCIERGE2
+What are the two different portals FXcalibur Productions will need for sign-ups?
+FXcalibur Productions will need two different portals for sign-ups:1
+For the vendors2
+For the celebrities, athletes, and musicians3
+For the VIPs4
+The document indicates a need for two different portals, but then lists three specific groups that need portals. The three groups are:15
+The vendors2
+The celebrities, athletes, musicians3
+The VIPs4
+What specific offerings are included in FXcalibur Productions' fusion of elements to build cinematic live experiences?
+FXcalibur Productions fuses the following specific offerings to build cinematic live experiences:
+Film-level storytelling1
+Hollywood-grade production1
+Advanced CGI & animation1
+Special effects & spectacle design2
+Immersive stage environments2
+Top celebrity appearances2
+Elite sports talent integration2
+World-class music performance & immersive sound production3
+What is the process for vendors to be added to FXcalibur Productions' vendor list?
+The process for vendors to be added to FXcalibur Productions' vendor list is as follows:
+Vendors must fill out a form for their specific section.1
+FXcalibur Productions will assess the forms.2
+If a vendor is accepted, they will be placed on the vendor list.3
+Accepted vendors must then pay a commission to FXcalibur Productions for getting them jobs.3
+What items are included in the top menu bar of the FXcalibur Productions wireframe?
+The items included in the top menu bar of the FXcalibur Productions wireframe are:
+About Us1
+Services2
+Memberships3
+Team4
+Events5
+
+FXcalibur Productions stated they need two different portals for sign-ups:1
+For the vendors2
+For the celebrities, athletes, musicians3
+For the VIPs4
+Although the document says "We need two different portals for them to sign up", it then lists three distinct groups: vendors, celebrities, athletes, and musicians, and VIPs.
